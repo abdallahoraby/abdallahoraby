@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdallah Oraby</h1>
-<h3 align="center">Senior WordPress Developer | PHP • JS • APIs • Performance</h3>
+<h3 align="center">Senior Software Developer | PHP • JS • APIs • Performance</h3>
 
 <p align="center">
   <a href="https://abdallahoraby.com">🌐 Portfolio</a> •
